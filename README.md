@@ -1,10 +1,8 @@
 # One site for all projects
 
-A home page that lists every project, and one page per project. Made to run as
-one app on [SciLifeLab Serve](https://serve.scilifelab.se/).
+A home page that lists every project, and one page per project. Made to run as one app on [SciLifeLab Serve](https://serve.scilifelab.se/). Below are the instructions for how to create a Docker image and how to add a new app to SciLifeLab Serve.
 
-Serve does not allow sensitive data. Only put data on it that you could publish
-with the paper.
+Serve does not allow sensitive data. Only put data on it that you could publish with the paper.
 
 ## How the app folders are structured
 
